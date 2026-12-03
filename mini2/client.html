@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>CORS клиент</title>
+</head>
+<body>
+  <h1>Проверка CORS</h1>
+  <script>
+    fetch("http://127.0.0.1:8000/hello")
+      .then((r) => r.json())
+      .then((data) => {
+        console.log("OK:", data);
+        alert(data.message);
+      })
+      .catch((err) => {
+        console.error("Ошибка:", err);
+        alert("Ошибка - чек консоль");
+      });
+  </script>
+</body>
+</html>
